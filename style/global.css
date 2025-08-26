@@ -1,0 +1,41 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root{
+  /*Font*/
+  --leckerli-One: "Leckerli One", cursive;
+  --baloo: "Baloo 2", sans-serif;
+  --open-sans: "Open Sans", sans-serif;
+
+  --logo: 400 40px/auto var(--leckerli-One);
+
+  --h-md: 700 28px/auto var(--baloo);
+  --h-sm: 700 18px/auto var(--baloo);
+
+  --body-md: 400 16px/auto var(--open-sans);
+  --body-sm: 400 14px/auto var(--open-sans);
+  --body-xs: 400 12px/auto var(--open-sans);
+
+  /*color*/
+  --brand-light: #59B2FF;
+  --brand-mid: #3487CF;
+  --brand-dark: #1D6FB6;
+
+  --danger: #FF5959;
+
+  --input-base: #1C1F21;
+  --input-stroke: #363B40;
+  --input-placeholder: #869198;
+
+  --shape-background: #131516;
+  --shape-body: #212427;
+  --shape-button: #2D3136;
+  --shape-hover: #383D42;
+
+  --text-body: #C8CDD0;
+  --text-heading: #F9F9F9;
+
+}
