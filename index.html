@@ -22,8 +22,64 @@
       </div>
     </header>
   </aside>
-  <main>
 
+
+  <main>
+    <form>
+      <fieldset>
+    
+        <legend >Crie seu convite</legend>
+
+        <div class="title">
+          <img src="assets/icon/calendar.svg" alt="iconi de caledario">
+          <h2>Sobre o evento</h2>
+        </div>
+        <div class="info-wrapper input-grid">
+          <div class="input-wrapper">
+            <label for="title">Titulo</label>
+            <input type="text" name="title" id="title" class="input-lg" placeholder="Nome do evento">
+          </div>
+
+          <div class="input-wrapper">
+            <label for="start">Inicio</label>
+            <input type="text" name="start" id="start" class="input-md" placeholder="DD/MM/AAAA, --:--">
+          </div>
+
+          <div class="input-wrapper">
+            <label for="end">Fim</label>
+            <input type="text" name="end" id="end" class="input-md" placeholder="DD/MM/AAAA, --:--">
+          </div>
+
+          <div class="input-wrapper">
+            <label for="type">Tipo</label>
+            <div class="radio-wrapper">
+              <div class="radio-inner">
+                <div class="radio-image-primary"></div>
+                <input type="radio" name="type" id="in-person" checked>
+                <label for="in-person">Presencial</label>
+              </div>
+
+              <div class="radio-inner">
+                <div class="radio-image-secondary"></div>
+                <input type="radio" name="type" id="online">
+                <label for="online">Online</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="input-wrapper">
+            <label for="location">Local</label>
+            <input type="text" name="location" id="local" class="input-md" placeholder="Link ou endereço">
+          </div>
+
+          <div class="input-wrapper">
+            <label for="descrition">Descrição </label>
+            <textarea name="descrition" id="descrition" placeholder="Escreva sobre os detalhes do evento"></textarea>
+          </div>
+
+        </div>
+      </fieldset>
+    </form>
   </main>
 </body>
 </html>

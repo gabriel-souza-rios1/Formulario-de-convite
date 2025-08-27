@@ -1,0 +1,22 @@
+.title{
+  color: var(--text-heading);
+  display: flex;
+  margin-bottom: 24px;
+  font: var(--h-sm);
+  gap: .50rem;
+  img{
+    width: 1.5rem;
+    height: 1.5;
+  }
+}
+
+.input-lg{
+  width:35rem;
+}
+.input-md{
+  width:17rem;
+}
+
+
+
+  

@@ -4,7 +4,6 @@ aside{
   background-size: cover;
   height: 728px;
   width: 400px;
-  margin: 1rem;
   border-radius: .75rem;
 
   & header{
@@ -27,7 +26,6 @@ aside{
       font-size: 40px;
       font-weight: 400;
       color: #FF598B;
-      margin-top: 1rem;
     }
     & p{
       font: var(--body-md);

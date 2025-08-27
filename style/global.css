@@ -37,8 +37,36 @@
 }
 
 body{
-  background-image: linear-gradient(var(--shape-background), var(--shape-body));
-
+  background-color: var(--shape-background);
   display: grid;
+  overflow: hidden;
   grid-template-columns: 1fr 2fr;
+  justify-self: center;
+  gap: 1rem;
+}
+
+main{
+  background-color: var(--shape-body);
+  border-radius: .75rem;
+  width: 41rem;
+  display: flex;
+  flex-direction: column;
+}
+
+form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  fieldset{
+    border: none;
+  }
+  legend{
+    color: var(--text-heading);
+    padding-block: 5rem 2.5rem;
+    font: var(--h-md);
+  }
+
+}
+input{
+  color: var(--text-body);
 }
