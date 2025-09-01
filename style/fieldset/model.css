@@ -1,0 +1,42 @@
+.model-wrapper{
+    
+    position: relative;
+    z-index: 0;
+    & input,
+    & input:focus,
+    & input:hover{
+        all: inherit;
+        position: absolute;
+        inset: 0;
+    }
+    input[type="checkbox"]{
+        margin-top: 16px;
+        background-image: url(../../assets/icon/btn1.svg);
+        display: flex;
+        width: 4rem;
+        height: 2rem;
+        &::before{
+            content: "Escuro";
+            font: var(--body-sm);
+            color: var(--text-heading);
+            margin-left: 5rem;
+            margin-top: 0.5rem;
+        }
+        &:checked{
+        background-image: url(../../assets/icon/btn2.svg);
+            &::before{
+                content: "Claro";
+                font: var(--body-sm);
+                color: var(--text-heading);
+                margin-left: 5rem;
+                margin-top: 0.5rem;
+            }
+        }
+    }
+    label{
+        font: var(--h-md);
+        color: var(--text-heading);
+    }
+}
+
+

@@ -37,17 +37,17 @@
         <div class="info-wrapper input-grid">
           <div class="input-wrapper">
             <label for="title">Titulo</label>
-            <input type="text" name="title" id="title" class="input-lg" placeholder="Nome do evento">
+            <input type="text" name="title" id="title" class="input-lg" placeholder="Nome do evento" required>
           </div>
 
           <div class="input-wrapper">
             <label for="start">Inicio</label>
-            <input type="text" name="start" id="start" class="input-md" placeholder="DD/MM/AAAA, --:--">
+            <input type="text" name="start" id="start" class="input-md" placeholder="DD/MM/AAAA, --:--" required>
           </div>
 
           <div class="input-wrapper">
             <label for="end">Fim</label>
-            <input type="text" name="end" id="end" class="input-md" placeholder="DD/MM/AAAA, --:--">
+            <input type="text" name="end" id="end" class="input-md" placeholder="DD/MM/AAAA, --:--" required>
           </div>
 
           <div class="input-wrapper">
@@ -69,7 +69,7 @@
 
           <div class="input-wrapper">
             <label for="location">Local</label>
-            <input type="text" name="location" id="local" class="input-md" placeholder="Link ou endereço">
+            <input type="text" name="location" id="local" class="input-md" placeholder="Link ou endereço" required  >
           </div>
 
           <div class="input-wrapper">
@@ -78,6 +78,156 @@
           </div>
 
         </div>
+      </fieldset>
+
+      <fieldset class="customization">
+        <div class="title">
+          <img src="assets/icon/brush.svg" alt="">
+          <h2>Personalize</h2>
+        </div>
+        <div class="color-wrapper">
+            <label for="color">Selecione a cor</label>
+            <div class="select-color">
+              <input type="radio" name="color" id="blue">
+              <input type="radio" name="color" id="navy">
+              <input type="radio" name="color" id="purple">
+              <input type="radio" name="color" id="fuschia">
+              <input type="radio" name="color" id="pink">
+              <input type="radio" name="color" id="red">
+              <input type="radio" name="color" id="orange">
+              <input type="radio" name="color" id="yellow">
+              <input type="radio" name="color" id="lime">
+              <input type="radio" name="color" id="green">
+              <input type="radio" name="color" id="cyan">
+            </div>
+        </div>
+
+        <div class="styles-update">
+          <h2>Tema do evento</h2>
+
+          <div class="select-theme">
+            <div class="thema">
+              <input type="radio" name="thema" id="birthday">
+              <label for="birthday">
+                <img src="assets/image/birthday.png" alt="">
+                <p>Aniversário</p>
+              </label>
+            </div>
+
+            <div class="thema">
+              <input type="radio" name="thema" id="kids">
+              <label for="kids">
+                <img src="assets/image/kids.png" alt="">
+                <p>Infantil</p>
+              </label>
+            </div>
+
+            <div class="thema">
+              <input type="radio" name="thema" id="graduation">
+              <label for="graduation">
+                <img src="assets/image/graduation.png" alt="">
+                <p>Formatura</p>
+              </label>
+            </div>
+           
+
+            <div class="thema">
+              <input type="radio" name="thema" id="wadding">
+              <label for="wadding">
+                <img src="assets/image/wadding.png" alt="">
+                <p>casamento</p>
+              </label>
+            </div>
+
+            <div class="thema">
+              <input type="radio" name="thema" id="baby_shower">
+              <label for="baby_shower">
+                <img src="assets/image/baby_shower.png" alt="baby_shower">
+                <p>Chá de bebê</p>
+              </label>
+            </div>
+
+            <div class="thema">
+              <input type="radio" name="thema" id="bridal_shower">
+              <label for="bridal_shower">
+                <img src="assets/image/bridal shower.png">
+                <p>Chá de cozinha</p>
+              </label>
+            </div>
+
+            <div class="thema">
+              <input type="radio" name="thema" id="carnaval">
+              <label for="carnaval">
+              <img src="assets/image/carnaval.png">
+                <p>Carnaval</p>
+              </label>
+            </div>  
+
+            <div class="thema">
+              <input type="radio" name="thema" id="Easter">
+              <label for="Easter">
+                <img src="assets/image/Easter.png">
+                <p>Páscoa</p>
+              </label>
+            </div>  
+
+            <div class="thema">
+              <input type="radio" name="thema" id="Saint_John">
+              <label for="Saint_John">
+                <img src="assets/image/Saint_John.png">
+                <p>São João</p>
+              </label>
+            </div>  
+
+            <div class="thema">
+              <input type="radio" name="thema" id="halloween">
+              <label for="halloween">
+                <img src="assets/image/halloween.png">
+                <p>Halloween</p>
+              </label>
+            </div> 
+
+            <div class="thema">
+              <input type="radio" name="thema" id="Christmas">
+              <label for="Christmas">
+                <img src="assets/image/Christmas.png">
+                Natal
+              </label>
+            </div> 
+
+            <div class="thema">
+              <input type="radio" name="thema" id="others">
+              <label for="others">
+                <img src="assets/image/others.png">
+                <p>Outros</p>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="model">
+            <label for="model">Estilo</label>
+            <div class="model-wrapper">
+              <div class="image-model"></div>
+              <input type="checkbox" name="model" id="model" >
+            </div>
+          </div>
+
+          <div class="area-update">
+            <label>Foto da capa</label>
+            <div class="area-wrapper">
+              <div class="btn-upload">
+                <img src="assets/icon/upload.svg" alt="">
+                <button type="button">Selecionar</button>
+              </div>
+              <span>Nenhum arquivo selecionado</span>
+            </div>
+          </div>
+        </div>
+
+          
+
       </fieldset>
     </form>
   </main>

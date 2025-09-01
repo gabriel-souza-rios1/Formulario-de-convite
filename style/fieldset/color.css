@@ -1,0 +1,97 @@
+.color-wrapper {
+  display: flex;
+  flex-direction: column;
+  input[type="radio"] {
+    width: 2.5rem;
+    height: 2.5rem;
+    appearance: none;
+    border-radius: 50%;
+    background-color: var(--shape-button);
+    position: relative;
+    cursor: pointer;
+  }
+
+  label{
+    font: var(--body-sm);
+  }
+
+  input[type="radio"]:hover{
+    background-color: var(--shape-hover);
+  }
+  input[type="radio"]:has(:checked){
+    background-color: var(--shape-hover);
+  }
+
+  .select-color{
+    display: flex;
+    gap: .75rem;
+    flex-direction: row;
+    margin-top: 1rem;
+  }
+
+
+  input[type="radio"]::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 50%;
+
+    
+  }
+  #blue::after{
+    background-color: #3487CF;
+  }
+
+  #navy::after{
+    background-color: #6A59FF;
+  }
+
+  #purple::after{
+    background-color: #B259FF;
+  }
+
+  #fuschia::after{
+    background-color: #FF59F9;
+  }
+
+  #pink::after{
+    background-color: #FF598B;
+  }
+
+  #red::after{
+    background-color: #FF5959;
+  }
+
+  #orange::after{
+    background-color: #FF8B59;
+  }
+
+  #yellow::after{
+    background-color: #FFCD59;
+  }
+
+  #lime::after{
+    background-color: #E1FF59;
+  }
+
+  #green::after{
+    background-color: #59FF91;
+  }
+
+  #cyan::after{
+    background-color: #59FFF9;
+  }
+  
+  input:hover{
+    border: none;
+  }
+  input:checked{
+    border: 1px solid var(--brand-light);
+  }
+
+
+}

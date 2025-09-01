@@ -39,20 +39,18 @@
 body{
   background-color: var(--shape-background);
   display: grid;
-  overflow: hidden;
   grid-template-columns: 1fr 2fr;
   justify-self: center;
   gap: 1rem;
 }
 
-main{
+main {
   background-color: var(--shape-body);
   border-radius: .75rem;
   width: 41rem;
   display: flex;
   flex-direction: column;
 }
-
 form{
   display: flex;
   flex-direction: column;
@@ -69,4 +67,14 @@ form{
 }
 input{
   color: var(--text-body);
+}
+
+.customization{
+  margin-top: 2.625rem;
+  
+}
+
+label{
+  font: var(--body-sm);
+  color: var(--text-heading);
 }

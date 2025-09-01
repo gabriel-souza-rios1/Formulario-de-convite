@@ -1,12 +1,13 @@
 .title{
   color: var(--text-heading);
   display: flex;
+  align-items: center;
   margin-bottom: 24px;
   font: var(--h-sm);
   gap: .50rem;
   img{
     width: 1.5rem;
-    height: 1.5;
+    height: 1.5rem;
   }
 }
 

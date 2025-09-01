@@ -1,0 +1,49 @@
+.area-update{
+    display: flex;
+    flex-direction: column;
+    margin-top: -1.4rem;
+    margin-left: 14rem;
+    gap: 1rem;
+    .area-wrapper{
+        display: flex;
+        flex-direction: row;
+        gap: 1rem;
+        align-items: center;
+    }
+    .btn-upload{
+        display: flex;
+        background-color: var(--shape-button);
+        width: 8rem;
+        height: 2rem;
+        border-radius: .5rem;
+        gap: 1rem;
+        justify-content: center;
+        button{
+            border: none;
+            background-color: transparent;
+            font: var(--body-sm);
+            color: var(--text-heading);
+        }
+        img{
+            margin-top: 0.5rem;
+            width: 1rem;
+            height: 1rem;
+        }
+        &:hover{
+            border: 1px solid var(--brand-light);
+           & img{
+                background-image: url(../../assets/icon/upload-hover.svg);
+            }
+        }
+    }
+    span{
+        font: var(--body-sm);
+        color: var(--text-heading);
+        gap: .5rem;
+    }
+    h2{
+        font: var(--body-sm);
+        color: var(--text-heading);
+    }
+    
+}
