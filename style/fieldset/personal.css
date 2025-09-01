@@ -1,0 +1,13 @@
+.personal{
+    margin-block: 2.5rem;
+}
+
+.personal-wrapper{
+
+    grid-template-areas: 
+    "name name"
+    "email phone";
+    div:nth-child(1){
+        grid-area: name;
+    }
+}

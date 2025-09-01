@@ -1,0 +1,21 @@
+.btn{
+    margin-top: 2.625rem;
+    width: 550px;
+    display: flex;
+    justify-content: end;
+    margin-bottom: 40px;
+    button{
+        display: flex;
+        gap: .5rem;
+        width: 10rem;
+        height: 4rem;
+        background-color: var(--brand-dark);
+        border: none;
+        border-radius: 0.5rem;
+        cursor: pointer;
+        justify-content: center;
+        align-items: center;
+        color: var(--text-body);
+        font: var(--body-sm);
+    }
+}

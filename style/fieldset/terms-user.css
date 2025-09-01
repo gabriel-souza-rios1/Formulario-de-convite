@@ -1,0 +1,30 @@
+.terms{
+    border-top: 2px solid var(--shape-button);
+    padding-top: 40px;
+}
+
+input[type="checkbox"] {
+  display: none;
+}
+
+input[type="checkbox"] + label::before {
+  content: "";
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+  background-image: url(../../assets/icon/nocheck.png);
+  cursor: pointer;
+}
+
+input[type="checkbox"]:checked + label::before {
+  background-image: url(../../assets/icon/check.svg);
+}
+
+a{
+    color: var(--brand-dark);
+}
+
+
+
+
